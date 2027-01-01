@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Liquid Glass · Awesome DESIGN.md</title>
+  <meta name="description" content="A portable design brief for AI agents. Compare a split lowercase a in glass, one ink and actual icon sizes.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="assets/mark.svg" width="28" height="28" alt="">Awesome DESIGN.md</div>
+    <nav>
+      <button id="language" type="button" lang="zh-CN">中文</button>
+      <a href="https://github.com/AeroCrafter/awesome-design-md-liquid-glass">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="title">
+      <h1 id="title">Liquid Glass</h1>
+      <p id="caption" aria-live="polite">A design brief for AI agents, from a floating toolbar to a 16 px icon.</p>
+      <div class="actions">
+        <button id="copy" type="button" aria-live="polite">Copy brief</button>
+        <a href="DESIGN.md" download>DESIGN.md <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 11v3h12v-3"/></svg></a>
+      </div>
+    </section>
+    <figure>
+      <div class="art">
+        <img class="glass" src="assets/glass.webp" alt="A split lowercase a in clear fluted and polished glass">
+        <img class="mono" src="assets/mark.svg" alt="A solid black a with a diagonal cut">
+        <div class="sizes">
+          <div><img src="assets/mark.svg" width="16" height="16" alt=""><span>16 px</span></div>
+          <div><img src="assets/mark.svg" width="32" height="32" alt=""><span>32 px</span></div>
+          <div><img src="assets/mark.svg" width="64" height="64" alt=""><span>64 px</span></div>
+        </div>
+      </div>
+      <fieldset>
+        <legend>Logo preview</legend>
+        <label><input type="radio" name="mode" value="glass" checked><span>Glass</span></label>
+        <label><input type="radio" name="mode" value="mono"><span>Ink</span></label>
+        <label><input type="radio" name="mode" value="sizes"><span>Sizes</span></label>
+      </fieldset>
+    </figure>
+  </main>
+
+  <dialog aria-labelledby="manual">
+    <form method="dialog">
+      <label for="brief" id="manual">Copy the selected brief</label>
+      <textarea id="brief" rows="9" readonly></textarea>
+      <button id="close">Done</button>
+    </form>
+  </dialog>
+  <script src="demo.js"></script>
+</body>
+</html>

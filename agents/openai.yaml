@@ -1,0 +1,4 @@
+interface:
+  display_name: "Liquid Glass"
+  short_description: "Design clear interfaces and minimal monochrome identities"
+  default_prompt: "Use $awesome-design-md-liquid-glass to design a photo browser and a matching monochrome app icon."
